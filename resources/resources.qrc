@@ -1,0 +1,18 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/icons">
+        <file>icons/settings.svg</file>
+        <file>icons/scan.svg</file>
+        <file>icons/start.svg</file>
+        <file>icons/stop.svg</file>
+    </qresource>
+    <qresource prefix="/images">
+        <!-- Application images -->
+    </qresource>
+    <qresource prefix="/config">
+        <!-- Configuration templates -->
+    </qresource>
+    <qresource prefix="/styles">
+        <file>styles/modern.qss</file>
+    </qresource>
+</RCC>

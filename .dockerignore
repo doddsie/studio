@@ -1,0 +1,47 @@
+# Docker ignore file - excludes files from Docker build context
+
+# Build directories
+build/
+build-*/
+.cmake/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+*.pro.user
+*.autosave
+
+# Git
+.git/
+.gitignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.swp
+*.swo
+*~
+.*.swp
+
+# Compiled files
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+
+# Documentation builds
+docs/_build/
+doxygen/
+
+# Test artifacts
+Testing/
+*.log
+
+# Package managers
+node_modules/
+vendor/

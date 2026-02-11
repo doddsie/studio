@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake:*)",
+      "Bash(brew --version:*)",
+      "Bash(docker-compose exec ddistudio grep:*)",
+      "Bash(docker-compose exec:*)",
+      "Bash(docker-compose ps:*)"
+    ]
+  }
+}
